@@ -1,6 +1,6 @@
 # Creating a Bot Account
 
-In order to work with the library and the Discord API in general, we must first create a Discord Bot account.
+In order to work with the Discord API in general, we must first create a Discord Bot account.
 
 Creating a Bot account is a pretty straightforward process.
 
@@ -54,14 +54,11 @@ If you want to invite your bot you must create an invite URL for it.
 
 ![oauth2](https://user-images.githubusercontent.com/19473034/138142792-85c39c7f-27c1-4eea-b5f6-9541379993cb.png)
 
-5. How the OAuth2 page should look like. 
-
 5. Tick the “bot” checkbox under “scopes”.
 
 ![scopes](https://user-images.githubusercontent.com/19473034/138142928-23da5809-5b8c-4043-8ed3-36464ec23d36.png)
 
-6. Tick the permissions required for your bot to function under “Bot Permissions”.
-- Please be aware of the consequences of requiring your bot to have the “Administrator” permission.
+6. Tick the permissions required that are visible below for your bot to function under “Bot Permissions”.
 - Bot owners must have 2FA enabled for certain actions and permissions when added in servers that have Server-Wide 2FA enabled. Check the [2FA support page](https://support.discord.com/hc/en-us/articles/219576828-Setting-up-Two-Factor-Authentication) for more information.
 
 ![permissions](https://user-images.githubusercontent.com/19473034/138143126-5b6ac347-1975-4a3f-8eca-37eb6fbe0361.png)
