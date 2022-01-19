@@ -56,12 +56,12 @@ If you want to invite your bot you must create an invite URL for it.
 
 5. Tick the “bot” checkbox under “scopes”.
 
-![scopes](https://user-images.githubusercontent.com/19473034/138142928-23da5809-5b8c-4043-8ed3-36464ec23d36.png)
+![scopes](https://user-images.githubusercontent.com/19473034/150203362-b960f24b-a618-43de-a425-7a8f187c5c47.png)
 
 6. Tick the permissions required that are visible below for your bot to function under “Bot Permissions”.
 - Bot owners must have 2FA enabled for certain actions and permissions when added in servers that have Server-Wide 2FA enabled. Check the [2FA support page](https://support.discord.com/hc/en-us/articles/219576828-Setting-up-Two-Factor-Authentication) for more information.
 
-![permissions](https://user-images.githubusercontent.com/19473034/138143126-5b6ac347-1975-4a3f-8eca-37eb6fbe0361.png)
+![permissions](https://user-images.githubusercontent.com/19473034/150203427-d21fa193-46d3-45a1-b5c1-056e555c5b6c.png)
 
 7. Now the resulting URL can be used to add your bot to a server. Copy and paste the URL into your browser, choose a server to invite the bot to, and click “Authorize”.
 
