@@ -63,6 +63,10 @@ If you want to invite your bot you must create an invite URL for it.
 
 ![permissions](https://user-images.githubusercontent.com/19473034/150203427-d21fa193-46d3-45a1-b5c1-056e555c5b6c.png)
 
+Or, if you want a faster approach, simply replace `<ApplicationID>` in the following URL with your application ID.
+
+`https://discord.com/api/oauth2/authorize?client_id=<ApplicationID>&permissions=274923088960&scope=bot%20applications.commands`
+
 7. Now the resulting URL can be used to add your bot to a server. Copy and paste the URL into your browser, choose a server to invite the bot to, and click “Authorize”.
 
 ***
