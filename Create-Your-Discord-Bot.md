@@ -42,9 +42,19 @@ And that’s it. You now have a bot account and you can login with that token.
 
 # Inviting Your Bot
 
-So you’ve made a Bot User but it’s not actually in any server.
+Congratulations, you’ve created a Bot User but it’s not actually in any server.
 
 If you want to invite your bot you must create an invite URL for it.
+
+## Automatically
+
+The faster approach is simply replace `<ApplicationID>` in the following URL with your application ID.
+
+`https://discord.com/api/oauth2/authorize?client_id=<ApplicationID>&permissions=275191524416&scope=bot%20applications.commands`
+
+Otherwise, you have the manual process below. ⬇️
+
+## Manually
 
 1. Make sure you’re logged on to the [Discord website](https://discord.com/).
 2. Navigate to the [application page](https://discord.com/developers/applications).
@@ -61,11 +71,7 @@ If you want to invite your bot you must create an invite URL for it.
 6. Tick the permissions required that are visible below for your bot to function under “Bot Permissions”.
 - Bot owners must have 2FA enabled for certain actions and permissions when added in servers that have Server-Wide 2FA enabled. Check the [2FA support page](https://support.discord.com/hc/en-us/articles/219576828-Setting-up-Two-Factor-Authentication) for more information.
 
-![permissions](https://user-images.githubusercontent.com/19473034/150203427-d21fa193-46d3-45a1-b5c1-056e555c5b6c.png)
-
-Or, if you want a faster approach, simply replace `<ApplicationID>` in the following URL with your application ID.
-
-`https://discord.com/api/oauth2/authorize?client_id=<ApplicationID>&permissions=274923088960&scope=bot%20applications.commands`
+![permissions](https://user-images.githubusercontent.com/19473034/152219257-94660c0b-b864-4b89-92bf-aba1d01612eb.png)
 
 7. Now the resulting URL can be used to add your bot to a server. Copy and paste the URL into your browser, choose a server to invite the bot to, and click “Authorize”.
 
