@@ -32,17 +32,15 @@ Creating a Bot account is a pretty straightforward process.
 
 ⚠ The possibilities are endless, so do not share this token.
 
-⚠ If you accidentally leaked your token, click the “Regenerate” button as soon as possible. This revokes your old token and re-generates a new one. Now you need to use the new token to login.
+⚠ If you accidentally leak your token, click the “Regenerate” button as soon as possible. This will revoke your old token and re-generates a new one, which you will need to use to login again.
 
 ***
 
-And that’s it. You now have a bot account and you can login with that token.
-
 # Inviting Your Bot
 
-Congratulations, you’ve created a Bot User but it’s not actually in any server.
+**Congratulations**, you’ve created a Bot User but it’s not actually in any server.
 
-If you want to invite your bot you must create an invite URL for it.
+If you want to **invite your bot** you must create an invite URL for it.
 
 ## Automatically
 
@@ -78,4 +76,3 @@ Otherwise, you have the manual process below. ⬇️
 ⚠ _**Important!**_ The person adding the bot needs “Manage Server” permissions to do so.
 
 ***
-Based on [discord-py's docs](https://discordpy.readthedocs.io/en/stable/discord.html)
