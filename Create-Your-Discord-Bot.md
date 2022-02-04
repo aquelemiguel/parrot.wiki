@@ -24,7 +24,7 @@ Creating a Bot account is a pretty straightforward process.
 
 ![bot](https://user-images.githubusercontent.com/19473034/138142556-1d533fa2-2ef1-42e0-9dad-0ed2cf68b9c9.png) 
 
-7. Now you will need to save two important number sequences. The `token` in the **Bot** page, and the `Application ID` in the **General Information** page. These will go to your `.env` file, which you can.
+7. Now you will need to save two important number sequences. The `token` in the **Bot** page, and the `Application ID` in the **General Information** page. These will go to your `.env` file, which should be similar to our [example .env](https://github.com/aquelemiguel/parrot/blob/main/.env.example).
 
 ***
 
